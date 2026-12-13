@@ -1,9 +1,9 @@
 cask "chonk" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "aaf90530d691aadd540bbf46c3a5d06d68aa0368b3906c3a40961c51c770c54c",
-         intel: "1d944c75072ce8106bb126948ca289e88709dd4322c35474516ec5775f051553"
+  version "0.5.1"
+  sha256 arm:   "1fec2240ac1215135ec8affde657b7ef58ae471df6264958976ec9267081e983",
+         intel: "ba7fe9b63ced9402d98e184e1b5d6915df238fd2a58ccf5ad598ded10bf52ec4"
 
   url "https://github.com/dashbitco/chonk-releases/releases/download/v#{version}/Chonk-darwin-#{arch}.dmg"
   name "Chonk"
